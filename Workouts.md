@@ -1,5 +1,3 @@
-# Workouts
-
 ## Access your workouts page
 * On desktop, click on `Workouts` in the navigation bar
 * On mobile, press the menu button on the top right and select `Workouts`
