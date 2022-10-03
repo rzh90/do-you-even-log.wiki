@@ -1,5 +1,3 @@
-# Food Log
-
 ## Access your food log page
 * On desktop, click on `Food` in the navigation bar
 * On mobile, press the menu button on the top right and select `Food`
