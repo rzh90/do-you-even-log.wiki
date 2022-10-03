@@ -1,5 +1,3 @@
-# Account
-
 After creating an account and logging in, you will be taken to your account dashboard.
 
 The dashboard shows your current stats.
