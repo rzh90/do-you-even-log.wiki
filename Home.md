@@ -3,6 +3,4 @@
 Need help using the app?
 * [Account](https://github.com/ruinaz90/do-you-even-log/wiki/Account)
 * [Workouts](https://github.com/ruinaz90/do-you-even-log/wiki/Workouts)
-* [Food log](https://github.com/ruinaz90/do-you-even-log/wiki/Food)
-* [Plate calculator](https://github.com/ruinaz90/do-you-even-log/wiki/Plate)
-* [Rest timer](https://github.com/ruinaz90/do-you-even-log/wiki/Rest)
+* [Food log](https://github.com/ruinaz90/do-you-even-log/wiki/Food-Log)
