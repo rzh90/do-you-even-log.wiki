@@ -23,3 +23,11 @@ The plate calculator can be used to calculate how many plates you need to put on
 * Enter the number of pounds for a target weight.
 * Click `Calculate`
 * The calculator will display the plates needed to reach the target weight. If the weight entered is not possible with the plates you have, the calculator will display the closest weight that is possible. For example, if you enter 110 lbs but do not have 2.5 lb plates, the calculator will display plates needed for 105 lbs.
+
+## Rest timer
+Use the rest timer to monitor your recovery time between sets.
+
+### To use
+* Enter the time in minutes and seconds.
+* Press `Start` to begin the timer.
+* You can pause the timer by pressing `Stop` and reset the timer by pressing `Reset`.
